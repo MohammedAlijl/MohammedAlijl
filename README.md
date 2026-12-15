@@ -19,7 +19,7 @@ I build RAG systems and AI agents, with experience in Arabic-language data and a
 
 | Project | What it does | Result |
 | --- | --- | --- |
-| Manat (graduation project) | Arabic voice assistant that answers by quoting the exact text from its sources, so it never makes answers up. Built by a team of 3 | Built the document extraction and knowledge-base layer, plus the MCP integration |
+| Manat (graduation project) | Arabic voice assistant that answers by quoting the exact text from its sources | Built the document extraction and knowledge-base layer |
 | Company Knowledge Base (Hawaz co-op) | RAG system over Arabic company documents | Multi-format parsing, hybrid search (dense + BM25) with reranking, and an MCP server linking it to AI assistants |
 | [intelligent-it-hr-helpdesk-triage](https://github.com/MohammedAlijl/intelligent-it-hr-helpdesk-triage) | Routes employee IT/HR requests, answers policy questions with RAG, and opens tickets through tool calling | 1.00 answer relevancy (DeepEval) |
 | [Multi-Agent-Research-Paper-System](https://github.com/MohammedAlijl/Multi-Agent-Research-Paper-System) | Five n8n agents turn a topic into a full research paper | Checker agents review each stage, with retry limits to stop endless loops |
