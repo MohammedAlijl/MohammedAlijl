@@ -1,6 +1,6 @@
 # Mohammed Alijl
 
-### AI Engineer · RAG & Agentic AI 
+### AI Engineer · Software Engineer · RAG & Agentic AI 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-alijl/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammedalajel2@gmail.com)
@@ -8,7 +8,7 @@
 
 ## About
 
-I build RAG systems and AI agents, with experience in Arabic-language data and a strong focus on software engineering: clean code, automated testing and CI/CD.
+I build RAG systems and AI agents, with experience in Arabic-language data. I work from strong software engineering fundamentals (system architecture, data management, automated testing), use coding agents effectively, and turn user needs into clear product decisions.
 
 - **AI Engineer Intern** (co-op) at Hawaz: built a RAG-based knowledge base for company documents.
 - **Modern Software Engineering & AI Systems Bootcamp**, Tuwaiq Academy (8 weeks).
@@ -23,7 +23,6 @@ I build RAG systems and AI agents, with experience in Arabic-language data and a
 | Company Knowledge Base (Hawaz co-op) | RAG system over Arabic company documents | Multi-format parsing, hybrid search (dense + BM25) with reranking, and an MCP server linking it to AI assistants |
 | [intelligent-it-hr-helpdesk-triage](https://github.com/MohammedAlijl/intelligent-it-hr-helpdesk-triage) | Routes employee IT/HR requests, answers policy questions with RAG, and opens tickets through tool calling | 1.00 answer relevancy (DeepEval) |
 | [Multi-Agent-Research-Paper-System](https://github.com/MohammedAlijl/Multi-Agent-Research-Paper-System) | Five n8n agents turn a topic into a full research paper | Checker agents review each stage, with retry limits to stop endless loops |
-| [MCP-Tools-Server](https://github.com/MohammedAlijl/MCP-Tools-Server) | Turns n8n into an MCP server for AI assistants | Three tools (Gmail, weather, Google Drive) callable from one URL, no code |
 | saudi-laws-search | Search over the Saudi Personal Data Protection Law | In progress |
 | [imdb-analysis](https://github.com/MohammedAlijl/imdb-analysis) | Analysis of the IMDB Top 1000 movies with Pandas and Seaborn | Exploratory analysis with charts |
 
@@ -40,7 +39,6 @@ I build RAG systems and AI agents, with experience in Arabic-language data and a
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Areas:** RAG · semantic search · agentic workflows · tool calling · prompt engineering · automated testing · CI/CD
 
 ## Certifications
 
