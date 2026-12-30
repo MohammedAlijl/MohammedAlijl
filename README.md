@@ -23,7 +23,6 @@ I build RAG systems and AI agents, with experience in Arabic-language data. I wo
 | Company Knowledge Base (Hawaz co-op) | RAG system over Arabic company documents | Multi-format parsing, hybrid search (dense + BM25) with reranking, and an MCP server linking it to AI assistants |
 | [intelligent-it-hr-helpdesk-triage](https://github.com/MohammedAlijl/intelligent-it-hr-helpdesk-triage) | Routes employee IT/HR requests, answers policy questions with RAG, and opens tickets through tool calling | 1.00 answer relevancy (DeepEval) |
 | [Multi-Agent-Research-Paper-System](https://github.com/MohammedAlijl/Multi-Agent-Research-Paper-System) | Five n8n agents turn a topic into a full research paper | Checker agents review each stage, with retry limits to stop endless loops |
-| saudi-laws-search | Search over the Saudi Personal Data Protection Law | In progress |
 | [imdb-analysis](https://github.com/MohammedAlijl/imdb-analysis) | Analysis of the IMDB Top 1000 movies with Pandas and Seaborn | Exploratory analysis with charts |
 
 ## Stack
